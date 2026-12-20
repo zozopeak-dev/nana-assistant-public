@@ -1,0 +1,5 @@
+name = "nana-webhook-sample"
+main = "worker.mjs"
+compatibility_date = "2026-11-24"
+
+# Set configuration in your own Worker. Do not put credentials in this file.
